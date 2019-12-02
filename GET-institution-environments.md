@@ -83,7 +83,6 @@ institution_id: string (A 24-byte hex ID)
     
 - `500` [Internal Server Error](https://github.com/ocariot/api-gateway/wiki/Internal-Server-Error)
 
-
 ### Query Strings (Optional)
 
 Query strings are used as follows: there must be a question mark following the URL and providing the parameters for the desired operations. There are four possible operations: filtering, paging, limiting, and sorting.
