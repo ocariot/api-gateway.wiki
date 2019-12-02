@@ -1,5 +1,9 @@
 ### [Home](https://github.com/ocariot/api-gateway/wiki)
 
+### OCARIoT users
+
+* [Available users](https://github.com/ocariot/api-gateway/wiki/Users-available-on-the-platform)
+
 ### Integration endpoints
 
 ### auth
