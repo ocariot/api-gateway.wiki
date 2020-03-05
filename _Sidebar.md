@@ -15,6 +15,7 @@
 * [DELETE users](https://github.com/ocariot/api-gateway/wiki/DELETE-users)
 * [PUT users.password](https://github.com/ocariot/api-gateway/wiki/PUT-users.password)
 * [POST users.reset-password](https://github.com/ocariot/api-gateway/wiki/POST-users.reset_password)
+* [POST users.types.scopes](https://github.com/ocariot/api-gateway/wiki/POST-users.types.scopes)
 
 ### institutions
 
