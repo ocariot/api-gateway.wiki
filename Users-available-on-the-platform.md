@@ -21,6 +21,7 @@ There are six user types defined in the context of OCARIoT, they are: Admin, App
 | environment         | environment:read |
 | missions            | missions:read |
 | gamificationprofile | gamificationprofile:read |
+| notifications       | notifications:create |
 
 ## Application
 
@@ -53,6 +54,7 @@ There are six user types defined in the context of OCARIoT, they are: Admin, App
 | missions            | missions:read |
 | gamificationprofile | gamificationprofile:read, gamificationprofile:update |
 | external            | external:sync |
+| notifications       | notifications:create |
 
 ## Educator
 
@@ -71,6 +73,7 @@ There are six user types defined in the context of OCARIoT, they are: Admin, App
 | missions            | missions:read |
 | gamificationprofile | gamificationprofile:read |
 | external            | external:sync |
+| notifications       | notifications:create |
 
 ## Family
 
@@ -88,6 +91,7 @@ There are six user types defined in the context of OCARIoT, they are: Admin, App
 | missions            | missions:read |
 | gamificationprofile | gamificationprofile:read |
 | external            | external:sync |
+| notifications       | notifications:create |
 
 ## Health Professional
 
@@ -106,3 +110,4 @@ There are six user types defined in the context of OCARIoT, they are: Admin, App
 | missions            | missions:read |
 | gamificationprofile | gamificationprofile:read |
 | external            | external:sync |
+| notifications       | notifications:create |
