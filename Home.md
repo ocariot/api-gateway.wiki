@@ -24,6 +24,10 @@ For more details go to the [Query Strings](https://github.com/ocariot/api-gatewa
 
 ## Account
 
+### auth
+
+* **POST auth** - [https://localhost/v1/auth](https://github.com/ocariot/api-gateway/wiki/POST-Auth)
+
 ### users     
               
 * **DELETE users** - [https://localhost/v1/users/{user_id}](https://github.com/ocariot/api-gateway/wiki/DELETE-users) 
