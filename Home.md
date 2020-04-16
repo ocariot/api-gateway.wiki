@@ -33,129 +33,129 @@ For more details go to the [Query Strings](https://github.com/ocariot/api-gatewa
 
 ### institutions
 
-* **POST institutions** - [](https://github.com/ocariot/api-gateway/wiki/POST-institutions)
-* **GET institutions** - [](https://github.com/ocariot/api-gateway/wiki/GET-institutions)
-* **GET institutions.inst_id** - [](https://github.com/ocariot/api-gateway/wiki/GET-institution-by-ID)
-* **PATCH institutions.inst_id** - [](https://github.com/ocariot/api-gateway/wiki/PATCH-institution-by-ID)
-* **DELETE institutions.inst_id** - [](https://github.com/ocariot/api-gateway/wiki/DELETE-institution-by-ID)
+* **POST institutions** - [https://localhost/v1/institutions](https://github.com/ocariot/api-gateway/wiki/POST-institutions)
+* **GET institutions** - [https://localhost/v1/institutions](https://github.com/ocariot/api-gateway/wiki/GET-institutions)
+* **GET institutions.inst_id** - [https://localhost/v1/institutions/{institution_id}](https://github.com/ocariot/api-gateway/wiki/GET-institution-by-ID)
+* **PATCH institutions.inst_id** - [https://localhost/v1/institutions/{institution_id}](https://github.com/ocariot/api-gateway/wiki/PATCH-institution-by-ID)
+* **DELETE institutions.inst_id** - [https://localhost/v1/institutions/{institution_id}](https://github.com/ocariot/api-gateway/wiki/DELETE-institution-by-ID)
 
 ### children
 
-* **POST children** - [](https://github.com/ocariot/api-gateway/wiki/POST-children)
-* **GET children** - [](https://github.com/ocariot/api-gateway/wiki/GET-children)
-* **GET children.child_id** - [](https://github.com/ocariot/api-gateway/wiki/GET-child-by-ID)
-* **PATCH children.child_id** - [](https://github.com/ocariot/api-gateway/wiki/PATCH-child-by-ID)
+* **POST children** - [https://localhost/v1/children](https://github.com/ocariot/api-gateway/wiki/POST-children)
+* **GET children** - [https://localhost/v1/children](https://github.com/ocariot/api-gateway/wiki/GET-children)
+* **GET children.child_id** - [https://localhost/v1/children/{child_id}](https://github.com/ocariot/api-gateway/wiki/GET-child-by-ID)
+* **PATCH children.child_id** - [https://localhost/v1/children/{child_id}](https://github.com/ocariot/api-gateway/wiki/PATCH-child-by-ID)
 
 ### educators
 
-* **POST educators** - [](https://github.com/ocariot/api-gateway/wiki/POST-educators)
-* **GET educators** - [](https://github.com/ocariot/api-gateway/wiki/GET-educators)
-* **GET educators.edu_id** - [](https://github.com/ocariot/api-gateway/wiki/GET-educator-by-ID)
-* **PATCH educators.edu_id** - [](https://github.com/ocariot/api-gateway/wiki/PATCH-educator-by-ID)
+* **POST educators** - [https://localhost/v1/educators](https://github.com/ocariot/api-gateway/wiki/POST-educators)
+* **GET educators** - [https://localhost/v1/educators](https://github.com/ocariot/api-gateway/wiki/GET-educators)
+* **GET educators.edu_id** - [https://localhost/v1/educators/{educator_id}](https://github.com/ocariot/api-gateway/wiki/GET-educator-by-ID)
+* **PATCH educators.edu_id** - [https://localhost/v1/educators/{educator_id}](https://github.com/ocariot/api-gateway/wiki/PATCH-educator-by-ID)
 
 ### educators.children.groups
 
-* **POST educators.children.groups** - [](https://github.com/ocariot/api-gateway/wiki/POST-educator-children-group)
-* **GET educators.children.groups** - [](https://github.com/ocariot/api-gateway/wiki/GET-educator-children-groups)
-* **GET educators.children.groups.group_id** - [](https://github.com/ocariot/api-gateway/wiki/GET-educator-children-group-by-ID)
-* **PATCH educators.children.groups.group_id** - [](https://github.com/ocariot/api-gateway/wiki/PATCH-educator-children-group-by-ID)
-* **DELETE educators.children.groups.group_id** - [](https://github.com/ocariot/api-gateway/wiki/DELETE-educator-children-group-by-ID)
+* **POST educators.children.groups** - [https://localhost/v1/educators/{educator_id}/children/groups](https://github.com/ocariot/api-gateway/wiki/POST-educator-children-group)
+* **GET educators.children.groups** - [https://localhost/v1/educators/{educator_id}/children/groups](https://github.com/ocariot/api-gateway/wiki/GET-educator-children-groups)
+* **GET educators.children.groups.group_id** - [https://localhost/v1/educators/{educator_id}/children/groups/{group_id}](https://github.com/ocariot/api-gateway/wiki/GET-educator-children-group-by-ID)
+* **PATCH educators.children.groups.group_id** - [https://localhost/v1/educators/{educator_id}/children/groups/{group_id}](https://github.com/ocariot/api-gateway/wiki/PATCH-educator-children-group-by-ID)
+* **DELETE educators.children.groups.group_id** - [https://localhost/v1/educators/{educator_id}/children/groups/{group_id}](https://github.com/ocariot/api-gateway/wiki/DELETE-educator-children-group-by-ID)
 
 ### families
 
-* **POST families** - [](https://github.com/ocariot/api-gateway/wiki/POST-families)
-* **GET families** - [](https://github.com/ocariot/api-gateway/wiki/GET-families)
-* **GET families.family_id** - [](https://github.com/ocariot/api-gateway/wiki/GET-family-by-ID)
-* **PATCH families.family_id** - [](https://github.com/ocariot/api-gateway/wiki/PATCH-family-by-ID)
+* **POST families** - [https://localhost/v1/families](https://github.com/ocariot/api-gateway/wiki/POST-families)
+* **GET families** - [https://localhost/v1/families](https://github.com/ocariot/api-gateway/wiki/GET-families)
+* **GET families.family_id** - [https://localhost/v1/families/{family_id}](https://github.com/ocariot/api-gateway/wiki/GET-family-by-ID)
+* **PATCH families.family_id** - [https://localhost/v1/families/{family_id}](https://github.com/ocariot/api-gateway/wiki/PATCH-family-by-ID)
 
 ### families.children
 
-* **GET families.children** - [](https://github.com/ocariot/api-gateway/wiki/GET-families.children)
-* **POST families.children** - [](https://github.com/ocariot/api-gateway/wiki/POST-families.children)
-* **DELETE families.children** - [](https://github.com/ocariot/api-gateway/wiki/DELETE-families.children)
+* **GET families.children** - [https://localhost/v1/families/{family_id}/children](https://github.com/ocariot/api-gateway/wiki/GET-families.children)
+* **POST families.children** - [https://localhost/v1/families/{family_id}/children/{child_id}](https://github.com/ocariot/api-gateway/wiki/POST-families.children)
+* **DELETE families.children** - [https://localhost/v1/families/{family_id}/children/{child_id}](https://github.com/ocariot/api-gateway/wiki/DELETE-families.children)
 
 ### healthprofessionals
 
-* **POST healthprofessionals** - [](https://github.com/ocariot/api-gateway/wiki/POST-healthprofessionals)
-* **GET healthprofessionals** - [](https://github.com/ocariot/api-gateway/wiki/GET-healthprofessionals)
-* **GET healthprofessionals.hprof_id** - [](https://github.com/ocariot/api-gateway/wiki/GET-health-professional-by-ID)
-* **PATCH healthprofessionals.hprof_id** - [](https://github.com/ocariot/api-gateway/wiki/PATCH-health-professional-by-ID)
+* **POST healthprofessionals** - [https://localhost/v1/healthprofessionals](https://github.com/ocariot/api-gateway/wiki/POST-healthprofessionals)
+* **GET healthprofessionals** - [https://localhost/v1/healthprofessionals](https://github.com/ocariot/api-gateway/wiki/GET-healthprofessionals)
+* **GET healthprofessionals.hprof_id** - [https://localhost/v1/healthprofessionals/{healthprofessional_id}](https://github.com/ocariot/api-gateway/wiki/GET-health-professional-by-ID)
+* **PATCH healthprofessionals.hprof_id** - [https://localhost/v1/healthprofessionals/{healthprofessional_id}](https://github.com/ocariot/api-gateway/wiki/PATCH-health-professional-by-ID)
 
 ### healthprofessionals.children.groups
 
-* **POST healthprofessionals.children.groups** - [](https://github.com/ocariot/api-gateway/wiki/POST-health-professional-children-group)
-* **GET healthprofessionals.children.groups** - [](https://github.com/ocariot/api-gateway/wiki/GET-health-professional-children-groups)
-* **GET healthprofessionals.children.groups.group_id** - [](https://github.com/ocariot/api-gateway/wiki/GET-health-professional-children-group-by-ID)
-* **PATCH healthprofessionals.children.groups.group_id** - [](https://github.com/ocariot/api-gateway/wiki/PATCH-health-professional-children-group-by-ID)
-* **DELETE healthprofessionals.children.groups.group_id** - [](https://github.com/ocariot/api-gateway/wiki/DELETE-health-professional-children-group-by-ID)
+* **POST healthprofessionals.children.groups** - [https://localhost/v1/healthprofessionals/{healthprofessional_id}/children/groups](https://github.com/ocariot/api-gateway/wiki/POST-health-professional-children-group)
+* **GET healthprofessionals.children.groups** - [https://localhost/v1/healthprofessionals/{healthprofessional_id}/children/groups](https://github.com/ocariot/api-gateway/wiki/GET-health-professional-children-groups)
+* **GET healthprofessionals.children.groups.group_id** - [https://localhost/v1/healthprofessionals/{healthprofessional_id}/children/groups/{group_id}](https://github.com/ocariot/api-gateway/wiki/GET-health-professional-children-group-by-ID)
+* **PATCH healthprofessionals.children.groups.group_id** - [https://localhost/v1/healthprofessionals/{healthprofessional_id}/children/groups/{group_id}](https://github.com/ocariot/api-gateway/wiki/PATCH-health-professional-children-group-by-ID)
+* **DELETE healthprofessionals.children.groups.group_id** - [https://localhost/v1/healthprofessionals/{healthprofessional_id}/children/groups/{group_id}](https://github.com/ocariot/api-gateway/wiki/DELETE-health-professional-children-group-by-ID)
 
 ### applications
 
-* **POST applications** - [](https://github.com/ocariot/api-gateway/wiki/POST-applications)
-* **GET applications** - [](https://github.com/ocariot/api-gateway/wiki/GET-applications)
-* **GET applications.app_id** - [](https://github.com/ocariot/api-gateway/wiki/GET-application-by-ID)
-* **PATCH applications.app_id** - [](https://github.com/ocariot/api-gateway/wiki/PATCH-application-by-ID)
+* **POST applications** - [https://localhost/v1/applications](https://github.com/ocariot/api-gateway/wiki/POST-applications)
+* **GET applications** - [https://localhost/v1/applications](https://github.com/ocariot/api-gateway/wiki/GET-applications)
+* **GET applications.app_id** - [https://localhost/v1/applications/{application_id}](https://github.com/ocariot/api-gateway/wiki/GET-application-by-ID)
+* **PATCH applications.app_id** - [https://localhost/v1/applications/{application_id}](https://github.com/ocariot/api-gateway/wiki/PATCH-application-by-ID)
 
 ## IoT Tracking
 
 ### children.physicalactivities
 
-* **POST children.physicalactivities** - [](https://github.com/ocariot/api-gateway/wiki/POST-child-physical-activity)
-* **GET children.physicalactivities** - [](https://github.com/ocariot/api-gateway/wiki/GET-child-physical-activities)
-* **GET children.physicalactivities.activity_id** - [](https://github.com/ocariot/api-gateway/wiki/GET-child-physical-activity-by-ID)
-* **DELETE children.physicalactivities.activity_id** - [](https://github.com/ocariot/api-gateway/wiki/DELETE-child-physical-activity-by-ID)
+* **POST children.physicalactivities** - [https://localhost/v1/children/{child_id}/physicalactivities](https://github.com/ocariot/api-gateway/wiki/POST-child-physical-activity)
+* **GET children.physicalactivities** - [https://localhost/v1/children/{child_id}/physicalactivities](https://github.com/ocariot/api-gateway/wiki/GET-child-physical-activities)
+* **GET children.physicalactivities.activity_id** - [https://localhost/v1/children/{child_id}/physicalactivities/{physicalactivity_id}](https://github.com/ocariot/api-gateway/wiki/GET-child-physical-activity-by-ID)
+* **DELETE children.physicalactivities.activity_id** - [https://localhost/v1/children/{child_id}/physicalactivities/{physicalactivity_id}](https://github.com/ocariot/api-gateway/wiki/DELETE-child-physical-activity-by-ID)
 
 ### children.logs
 
-* **POST children.logs** - [](https://github.com/ocariot/api-gateway/wiki/POST-child-logs)
-* **GET children.logs** - [](https://github.com/ocariot/api-gateway/wiki/GET-child-logs)
-* **GET children.logs.resource** - [](https://github.com/ocariot/api-gateway/wiki/GET-child-logs-by-resource)
+* **POST children.logs** - [https://localhost/v1/children/{child_id}/logs/{resource}](https://github.com/ocariot/api-gateway/wiki/POST-child-logs)
+* **GET children.logs** - [https://localhost/v1/children/{child_id}/logs/date/{date_start}/{date_end}](https://github.com/ocariot/api-gateway/wiki/GET-child-logs)
+* **GET children.logs.resource** - [https://localhost/v1/children/{child_id}/logs/{resource}/date/{date_start}/{date_end}](https://github.com/ocariot/api-gateway/wiki/GET-child-logs-by-resource)
 
 ### children.sleep
 
-* **POST children.sleep** - [](https://github.com/ocariot/api-gateway/wiki/POST-child-sleep)
-* **GET children.sleep** - [](https://github.com/ocariot/api-gateway/wiki/GET-child-sleep)
-* **GET children.sleep.sleep_id** - [](https://github.com/ocariot/api-gateway/wiki/GET-child-sleep-by-ID)
-* **DELETE children.sleep.sleep_id** - [](https://github.com/ocariot/api-gateway/wiki/DELETE-sleep-by-ID)
+* **POST children.sleep** - [https://localhost/v1/children/{child_id}/sleep](https://github.com/ocariot/api-gateway/wiki/POST-child-sleep)
+* **GET children.sleep** - [https://localhost/v1/children/{child_id}/sleep](https://github.com/ocariot/api-gateway/wiki/GET-child-sleep)
+* **GET children.sleep.sleep_id** - [https://localhost/v1/children/{child_id}/sleep/{sleep_id}](https://github.com/ocariot/api-gateway/wiki/GET-child-sleep-by-ID)
+* **DELETE children.sleep.sleep_id** - [https://localhost/v1/children/{child_id}/sleep/{sleep_id}](https://github.com/ocariot/api-gateway/wiki/DELETE-sleep-by-ID)
 
 ### children.weights
 
-* **POST children.weights** - [](https://github.com/ocariot/api-gateway/wiki/POST-child-weight)
-* **GET children.weights** - [](https://github.com/ocariot/api-gateway/wiki/GET-child-weight)
-* **GET children.weights.weight_id** - [](https://github.com/ocariot/api-gateway/wiki/GET-child-weight-by-ID)
-* **DELETE children.weights.weight_id** - [](https://github.com/ocariot/api-gateway/wiki/DELETE-child-weight-by-ID)
+* **POST children.weights** - [https://localhost/v1/children/{child_id}/weights](https://github.com/ocariot/api-gateway/wiki/POST-child-weight)
+* **GET children.weights** - [https://localhost/v1/children/{child_id}/weights](https://github.com/ocariot/api-gateway/wiki/GET-child-weight)
+* **GET children.weights.weight_id** - [https://localhost/v1/children/{child_id}/weights/{weight_id}](https://github.com/ocariot/api-gateway/wiki/GET-child-weight-by-ID)
+* **DELETE children.weights.weight_id** - [https://localhost/v1/children/{child_id}/weights/{weight_id}](https://github.com/ocariot/api-gateway/wiki/DELETE-child-weight-by-ID)
 
 ### children.bodyfats
 
-* **POST children.bodyfats** - [](https://github.com/ocariot/api-gateway/wiki/POST-child-body-fat)
-* **GET children.bodyfats** - [](https://github.com/ocariot/api-gateway/wiki/GET-child-body-fats)
-* **GET children.bodyfats.bodyfat_id** - [](https://github.com/ocariot/api-gateway/wiki/GET-child-body-fat-by-ID)
-* **DELETE children.bodyfats.bodyfat_id** - [](https://github.com/ocariot/api-gateway/wiki/DELETE-child-body-fat-by-ID)
+* **POST children.bodyfats** - [https://localhost/v1/children/{child_id}/bodyfats](https://github.com/ocariot/api-gateway/wiki/POST-child-body-fat)
+* **GET children.bodyfats** - [https://localhost/v1/children/{child_id}/bodyfats](https://github.com/ocariot/api-gateway/wiki/GET-child-body-fats)
+* **GET children.bodyfats.bodyfat_id** - [https://localhost/v1/children/{child_id}/bodyfats/{bodyfat_id}](https://github.com/ocariot/api-gateway/wiki/GET-child-body-fat-by-ID)
+* **DELETE children.bodyfats.bodyfat_id** - [https://localhost/v1/children/{child_id}/bodyfats/{bodyfat_id}](https://github.com/ocariot/api-gateway/wiki/DELETE-child-body-fat-by-ID)
 
 ### institutions.environments
 
-* **POST institutions.environments** - [](https://github.com/ocariot/api-gateway/wiki/POST-institution-environment)
-* **GET institutions.environments** - [](https://github.com/ocariot/api-gateway/wiki/GET-institution-environments)
-* **DELETE institutions.environments** - [](https://github.com/ocariot/api-gateway/wiki/DELETE-institution-environments)
-* **DELETE institutions.environments.environment_id** - [](https://github.com/ocariot/api-gateway/wiki/DELETE-institution-environment-by-ID)
+* **POST institutions.environments** - [https://localhost/v1/institutions/{institution_id}/environments](https://github.com/ocariot/api-gateway/wiki/POST-institution-environment)
+* **GET institutions.environments** - [https://localhost/v1/institutions/{institution_id}/environments](https://github.com/ocariot/api-gateway/wiki/GET-institution-environments)
+* **DELETE institutions.environments** - [https://localhost/v1/institutions/{institution_id}/environments](https://github.com/ocariot/api-gateway/wiki/DELETE-institution-environments)
+* **DELETE institutions.environments.environment_id** - [https://localhost/v1/institutions/{institution_id}/environments/{environment_id}](https://github.com/ocariot/api-gateway/wiki/DELETE-institution-environment-by-ID)
 
 ## Data Sync Agent
 
 ### fitbit
 
-* **GET fitbit** - [](https://github.com/ocariot/api-gateway/wiki/GET-fitbit)
+* **GET fitbit** - [https://localhost/v1/fitbit](https://github.com/ocariot/api-gateway/wiki/GET-fitbit)
 
 ### fitbit.subscriber
 
-* **GET fitbit.subscriber** - [](https://github.com/ocariot/api-gateway/wiki/GET-fitbit-subscriber)
-* **POST fitbit.subscriber** - [](https://github.com/ocariot/api-gateway/wiki/POST-fitbit-subscriber)
+* **GET fitbit.subscriber** - [https://localhost/v1/fitbit/subscriber](https://github.com/ocariot/api-gateway/wiki/GET-fitbit-subscriber)
+* **POST fitbit.subscriber** - [https://localhost/v1/fitbit/subscriber](https://github.com/ocariot/api-gateway/wiki/POST-fitbit-subscriber)
 
 ### users.fitbit.auth
 
-* **POST users.fitbit.auth** - [](https://github.com/ocariot/api-gateway/wiki/POST-user-fitbit-auth)
-* **GET users.fitbit.auth** - [](https://github.com/ocariot/api-gateway/wiki/GET-user-fitbit-auth)
-* **POST users.fitbit.auth.revoke** - [](https://github.com/ocariot/api-gateway/wiki/POST-user-fitbit-auth-revoke)
+* **POST users.fitbit.auth** - [https://localhost/v1/users/{user_id}/fitbit/auth](https://github.com/ocariot/api-gateway/wiki/POST-user-fitbit-auth)
+* **GET users.fitbit.auth** - [https://localhost/v1/users/{user_id}/fitbit/auth](https://github.com/ocariot/api-gateway/wiki/GET-user-fitbit-auth)
+* **POST users.fitbit.auth.revoke** - [https://localhost/v1/users/{user_id}/fitbit/auth/revoke](https://github.com/ocariot/api-gateway/wiki/POST-user-fitbit-auth-revoke)
 
 ### users.fitbit.sync
 
-* **POST users.fitbit.sync** - [](https://github.com/ocariot/api-gateway/wiki/POST-user-fitbit-sync)
+* **POST users.fitbit.sync** - [https://localhost/v1/users/{user_id}/fitbit/sync](https://github.com/ocariot/api-gateway/wiki/POST-user-fitbit-sync)
