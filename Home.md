@@ -168,143 +168,224 @@ For more details go to the [Query Strings](https://github.com/ocariot/api-gatewa
 
 ### Q1Sociodemographic
 
-* **GET q1sociodemographics** - https://localhost/v1/q1sociodemographics/count
-* **PUT q1sociodemographics** - https://localhost/v1/q1sociodemographics/{id}
-* **PATCH q1sociodemographics** - https://localhost/v1/q1sociodemographics/{id}
-* **GET q1sociodemographics** - https://localhost/v1/q1sociodemographics/{id}
-* **DELETE q1sociodemographics** - https://localhost/v1/q1sociodemographics/{id}
+* **GET q1sociodemographics.count** - https://localhost/v1/q1sociodemographics/count
+* **PUT q1sociodemographics.id** - https://localhost/v1/q1sociodemographics/{id}
+* **PATCH q1sociodemographics.id** - https://localhost/v1/q1sociodemographics/{id}
+* **GET q1sociodemographics.id** - https://localhost/v1/q1sociodemographics/{id}
+* **DELETE q1sociodemographics.id** - https://localhost/v1/q1sociodemographics/{id}
 * **POST q1sociodemographics** - https://localhost/v1/q1sociodemographics
 * **PATCH q1sociodemographics** - https://localhost/v1/q1sociodemographics
 * **GET q1sociodemographics** - https://localhost/v1/q1sociodemographics
 
 ### Q21ChildsHealthConditions
 
-* **GET q21childshealthconditions** - https://localhost/v1/q21childshealthconditions/count
-* **PUT q21childshealthconditions** - https://localhost/v1/q21childshealthconditions/{id}
-* **PATCH q21childshealthconditions** - https://localhost/v1/q21childshealthconditions/{id}
-* **GET q21childshealthconditions** - https://localhost/v1/q21childshealthconditions/{id}
-* **DELETE q21childshealthconditions** - https://localhost/v1/q21childshealthconditions/{id}
+* **GET q21childshealthconditions.count** - https://localhost/v1/q21childshealthconditions/count
+* **PUT q21childshealthconditions.id** - https://localhost/v1/q21childshealthconditions/{id}
+* **PATCH q21childshealthconditions.id** - https://localhost/v1/q21childshealthconditions/{id}
+* **GET q21childshealthconditions.id** - https://localhost/v1/q21childshealthconditions/{id}
+* **DELETE q21childshealthconditions.id** - https://localhost/v1/q21childshealthconditions/{id}
 * **POST q21childshealthconditions** - https://localhost/v1/q21childshealthconditions
 * **PATCH q21childshealthconditions** - https://localhost/v1/q21childshealthconditions
 * **GET q21childshealthconditions** - https://localhost/v1/q21childshealthconditions
 
 ### Q22ParentsHealthConditions
 
-* **GET q22parentshealthconditions** - https://localhost/v1/q22parentshealthconditions/count
-* **PUT q22parentshealthconditions** - https://localhost/v1/q22parentshealthconditions/{id}
-* **PATCH q22parentshealthconditions** - https://localhost/v1/q22parentshealthconditions/{id}
-* **GET q22parentshealthconditions** - https://localhost/v1/q22parentshealthconditions/{id}
-* **DELETE q22parentshealthconditions** - https://localhost/v1/q22parentshealthconditions/{id}
+* **GET q22parentshealthconditions.count** - https://localhost/v1/q22parentshealthconditions/count
+* **PUT q22parentshealthconditions.id** - https://localhost/v1/q22parentshealthconditions/{id}
+* **PATCH q22parentshealthconditions.id** - https://localhost/v1/q22parentshealthconditions/{id}
+* **GET q22parentshealthconditions.id** - https://localhost/v1/q22parentshealthconditions/{id}
+* **DELETE q22parentshealthconditions.id** - https://localhost/v1/q22parentshealthconditions/{id}
 * **POST q22parentshealthconditions** - https://localhost/v1/q22parentshealthconditions
 * **PATCH q22parentshealthconditions** - https://localhost/v1/q22parentshealthconditions
 * **GET q22parentshealthconditions** - https://localhost/v1/q22parentshealthconditions
 
 ### Q23IPAQ
 
-* **GET q23ipaq** - https://localhost/v1/q23ipaq/count
-* **PUT q23ipaq** - https://localhost/v1/q23ipaq/{id}
-* **PATCH q23ipaq** - https://localhost/v1/q23ipaq/{id}
-* **GET q23ipaq** - https://localhost/v1/q23ipaq/{id}
-* **DELETE q23ipaq** - https://localhost/v1/q23ipaq/{id}
+* **GET q23ipaq.count** - https://localhost/v1/q23ipaq/count
+* **PUT q23ipaq.id** - https://localhost/v1/q23ipaq/{id}
+* **PATCH q23ipaq.id** - https://localhost/v1/q23ipaq/{id}
+* **GET q23ipaq.id** - https://localhost/v1/q23ipaq/{id}
+* **DELETE q23ipaq.id** - https://localhost/v1/q23ipaq/{id}
 * **POST q23ipaq** - https://localhost/v1/q23ipaq
 * **PATCH q23ipaq** - https://localhost/v1/q23ipaq
 * **GET q23ipaq** - https://localhost/v1/q23ipaq
 
 ### Q3PhysicalAnthropometricMeasures
 
-* **GET q3physicalandanthropometricmeasures** - https://localhost/v1/q3physicalandanthropometricmeasures/count
-* **PUT q3physicalandanthropometricmeasures** - https://localhost/v1/q3physicalandanthropometricmeasures/{id}
-* **PATCH q3physicalandanthropometricmeasures** - https://localhost/v1/q3physicalandanthropometricmeasures/{id}
-* **GET q3physicalandanthropometricmeasures** - https://localhost/v1/q3physicalandanthropometricmeasures/{id}
-* **DELETE q3physicalandanthropometricmeasures** - https://localhost/v1/q3physicalandanthropometricmeasures/{id}
+* **GET q3physicalandanthropometricmeasures.count** - https://localhost/v1/q3physicalandanthropometricmeasures/count
+* **PUT q3physicalandanthropometricmeasures.id** - https://localhost/v1/q3physicalandanthropometricmeasures/{id}
+* **PATCH q3physicalandanthropometricmeasures.id** - https://localhost/v1/q3physicalandanthropometricmeasures/{id}
+* **GET q3physicalandanthropometricmeasures.id** - https://localhost/v1/q3physicalandanthropometricmeasures/{id}
+* **DELETE q3physicalandanthropometricmeasures.id** - https://localhost/v1/q3physicalandanthropometricmeasures/{id}
 * **POST q3physicalandanthropometricmeasures** - https://localhost/v1/q3physicalandanthropometricmeasures
 * **PATCH q3physicalandanthropometricmeasures** - https://localhost/v1/q3physicalandanthropometricmeasures
 * **GET q3physicalandanthropometricmeasures** - https://localhost/v1/q3physicalandanthropometricmeasures
 
 ### Q401FoodFrequency
 
-* **GET q401ffq** - https://localhost/v1/q401ffq/count
-* **PUT q401ffq** - https://localhost/v1/q401ffq/{id}
-* **PATCH q401ffq** - https://localhost/v1/q401ffq/{id}
-* **GET q401ffq** - https://localhost/v1/q401ffq/{id}
-* **DELETE q401ffq** - https://localhost/v1/q401ffq/{id}
+* **GET q401ffq.count** - https://localhost/v1/q401ffq/count
+* **PUT q401ffq.id** - https://localhost/v1/q401ffq/{id}
+* **PATCH q401ffq.id** - https://localhost/v1/q401ffq/{id}
+* **GET q401ffq.id** - https://localhost/v1/q401ffq/{id}
+* **DELETE q401ffq.id** - https://localhost/v1/q401ffq/{id}
 * **POST q401ffq** - https://localhost/v1/q401ffq
 * **PATCH q401ffq** - https://localhost/v1/q401ffq
 * **GET q401ffq** - https://localhost/v1/q401ffq
 
 ### Q402FoodHabitsandFeedingBehaviours
 
-* **GET q402foodhabitsandfeedingbehaviors** - https://localhost/v1/q402foodhabitsandfeedingbehaviors/count
-* **PUT q402foodhabitsandfeedingbehaviors** - https://localhost/v1/q402foodhabitsandfeedingbehaviors/{id}
-* **PATCH q402foodhabitsandfeedingbehaviors** - https://localhost/v1/q402foodhabitsandfeedingbehaviors/{id}
-* **GET q402foodhabitsandfeedingbehaviors** - https://localhost/v1/q402foodhabitsandfeedingbehaviors/{id}
-* **DELETE q402foodhabitsandfeedingbehaviors** - https://localhost/v1/q402foodhabitsandfeedingbehaviors/{id}
+* **GET q402foodhabitsandfeedingbehaviors.count** - https://localhost/v1/q402foodhabitsandfeedingbehaviors/count
+* **PUT q402foodhabitsandfeedingbehaviors.id** - https://localhost/v1/q402foodhabitsandfeedingbehaviors/{id}
+* **PATCH q402foodhabitsandfeedingbehaviors.id** - https://localhost/v1/q402foodhabitsandfeedingbehaviors/{id}
+* **GET q402foodhabitsandfeedingbehaviors.id** - https://localhost/v1/q402foodhabitsandfeedingbehaviors/{id}
+* **DELETE q402foodhabitsandfeedingbehaviors.id** - https://localhost/v1/q402foodhabitsandfeedingbehaviors/{id}
 * **POST q402foodhabitsandfeedingbehaviors** - https://localhost/v1/q402foodhabitsandfeedingbehaviors
 * **PATCH q402foodhabitsandfeedingbehaviors** - https://localhost/v1/q402foodhabitsandfeedingbehaviors
 * **GET q402foodhabitsandfeedingbehaviors** - https://localhost/v1/q402foodhabitsandfeedingbehaviors
 
 ### Q501PhysicalActivityForChildren
 
-* **GET q501physicalactivityforchildren** - https://localhost/v1/q501physicalactivityforchildren/count
-* **PUT q501physicalactivityforchildren** - https://localhost/v1/q501physicalactivityforchildren/{id}
-* **PATCH q501physicalactivityforchildren** - https://localhost/v1/q501physicalactivityforchildren/{id}
-* **GET q501physicalactivityforchildren** - https://localhost/v1/q501physicalactivityforchildren/{id}
-* **DELETE q501physicalactivityforchildren** - https://localhost/v1/q501physicalactivityforchildren/{id}
+* **GET q501physicalactivityforchildren.count** - https://localhost/v1/q501physicalactivityforchildren/count
+* **PUT q501physicalactivityforchildren.id** - https://localhost/v1/q501physicalactivityforchildren/{id}
+* **PATCH q501physicalactivityforchildren.id** - https://localhost/v1/q501physicalactivityforchildren/{id}
+* **GET q501physicalactivityforchildren.id** - https://localhost/v1/q501physicalactivityforchildren/{id}
+* **DELETE q501physicalactivityforchildren.id** - https://localhost/v1/q501physicalactivityforchildren/{id}
 * **POST q501physicalactivityforchildren** - https://localhost/v1/q501physicalactivityforchildren
 * **PATCH q501physicalactivityforchildren** - https://localhost/v1/q501physicalactivityforchildren
 * **GET q501physicalactivityforchildren** - https://localhost/v1/q501physicalactivityforchildren
 
 ### Q502PhysicalActivityandSedentaryHabits
 
-* **GET q502physicalactivityandsedentaryhabits** - https://localhost/v1/q502physicalactivityandsedentaryhabits/count
-* **PUT q502physicalactivityandsedentaryhabits** - https://localhost/v1/q502physicalactivityandsedentaryhabits/{id}
-* **PATCH q502physicalactivityandsedentaryhabits** - https://localhost/v1/q502physicalactivityandsedentaryhabits/{id}
-* **GET q502physicalactivityandsedentaryhabits** - https://localhost/v1/q502physicalactivityandsedentaryhabits/{id}
-* **DELETE q502physicalactivityandsedentaryhabits** - https://localhost/v1/q502physicalactivityandsedentaryhabits/{id}
+* **GET q502physicalactivityandsedentaryhabits.count** - https://localhost/v1/q502physicalactivityandsedentaryhabits/count
+* **PUT q502physicalactivityandsedentaryhabits.id** - https://localhost/v1/q502physicalactivityandsedentaryhabits/{id}
+* **PATCH q502physicalactivityandsedentaryhabits.id** - https://localhost/v1/q502physicalactivityandsedentaryhabits/{id}
+* **GET q502physicalactivityandsedentaryhabits.id** - https://localhost/v1/q502physicalactivityandsedentaryhabits/{id}
+* **DELETE q502physicalactivityandsedentaryhabits.id** - https://localhost/v1/q502physicalactivityandsedentaryhabits/{id}
 * **POST q502physicalactivityandsedentaryhabits** - https://localhost/v1/q502physicalactivityandsedentaryhabits
 * **PATCH q502physicalactivityandsedentaryhabits** - https://localhost/v1/q502physicalactivityandsedentaryhabits
 * **GET q502physicalactivityandsedentaryhabits** - https://localhost/v1/q502physicalactivityandsedentaryhabits
 
 ### Q503SleepingHabits
 
-* **GET q503sleepinghabits** - https://localhost/v1/q503sleepinghabits/count
-* **PUT q503sleepinghabits** - https://localhost/v1/q503sleepinghabits/{id}
-* **PATCH q503sleepinghabits** - https://localhost/v1/q503sleepinghabits/{id}
-* **GET q503sleepinghabits** - https://localhost/v1/q503sleepinghabits/{id}
-* **DELETE q503sleepinghabits** - https://localhost/v1/q503sleepinghabits/{id}
+* **GET q503sleepinghabits.count** - https://localhost/v1/q503sleepinghabits/count
+* **PUT q503sleepinghabits.id** - https://localhost/v1/q503sleepinghabits/{id}
+* **PATCH q503sleepinghabits.id** - https://localhost/v1/q503sleepinghabits/{id}
+* **GET q503sleepinghabits.id** - https://localhost/v1/q503sleepinghabits/{id}
+* **DELETE q503sleepinghabits.id** - https://localhost/v1/q503sleepinghabits/{id}
 * **POST q503sleepinghabits** - https://localhost/v1/q503sleepinghabits
 * **PATCH q503sleepinghabits** - https://localhost/v1/q503sleepinghabits
 * **GET q503sleepinghabits** - https://localhost/v1/q503sleepinghabits
 
 ### Q601ChildEatingBehaviour
 
-* **GET q601childeatingbehaviour** - https://localhost/v1/q601childeatingbehaviour/count
-* **PUT q601childeatingbehaviour** - https://localhost/v1/q601childeatingbehaviour/{id}
-* **PATCH q601childeatingbehaviour** - https://localhost/v1/q601childeatingbehaviour/{id}
-* **GET q601childeatingbehaviour** - https://localhost/v1/q601childeatingbehaviour/{id}
-* **DELETE q601childeatingbehaviour** - https://localhost/v1/q601childeatingbehaviour/{id}
+* **GET q601childeatingbehaviour.count** - https://localhost/v1/q601childeatingbehaviour/count
+* **PUT q601childeatingbehaviour.id** - https://localhost/v1/q601childeatingbehaviour/{id}
+* **PATCH q601childeatingbehaviour.id** - https://localhost/v1/q601childeatingbehaviour/{id}
+* **GET q601childeatingbehaviour.id** - https://localhost/v1/q601childeatingbehaviour/{id}
+* **DELETE q601childeatingbehaviour.id** - https://localhost/v1/q601childeatingbehaviour/{id}
 * **POST q601childeatingbehaviour** - https://localhost/v1/q601childeatingbehaviour
 * **PATCH q601childeatingbehaviour** - https://localhost/v1/q601childeatingbehaviour
 * **GET q601childeatingbehaviour** - https://localhost/v1/q601childeatingbehaviour
 
 ### Q602Autoperception
 
-* **GET q602autoperception** - https://localhost/v1/q602autoperception/count
-* **PUT q602autoperception** - https://localhost/v1/q602autoperception/{id}
-* **PATCH q602autoperception** - https://localhost/v1/q602autoperception/{id}
-* **GET q602autoperception** - https://localhost/v1/q602autoperception/{id}
-* **DELETE q602autoperception** - https://localhost/v1/q602autoperception/{id}
+* **GET q602autoperception.count** - https://localhost/v1/q602autoperception/count
+* **PUT q602autoperception.id** - https://localhost/v1/q602autoperception/{id}
+* **PATCH q602autoperception.id** - https://localhost/v1/q602autoperception/{id}
+* **GET q602autoperception.id** - https://localhost/v1/q602autoperception/{id}
+* **DELETE q602autoperception.id** - https://localhost/v1/q602autoperception/{id}
 * **POST q602autoperception** - https://localhost/v1/q602autoperception
 * **PATCH q602autoperception** - https://localhost/v1/q602autoperception
 * **GET q602autoperception** - https://localhost/v1/q602autoperception
 
 ### QFoodtracking
 
-* **GET qfoodtrackings** - https://localhost/v1/qfoodtrackings/count
-* **PUT qfoodtrackings** - https://localhost/v1/qfoodtrackings/{id}
-* **PATCH qfoodtrackings** - https://localhost/v1/qfoodtrackings/{id}
-* **GET qfoodtrackings** - https://localhost/v1/qfoodtrackings/{id}
-* **DELETE qfoodtrackings** - https://localhost/v1/qfoodtrackings/{id}
+* **GET qfoodtrackings.count** - https://localhost/v1/qfoodtrackings/count
+* **PUT qfoodtrackings.id** - https://localhost/v1/qfoodtrackings/{id}
+* **PATCH qfoodtrackings.id** - https://localhost/v1/qfoodtrackings/{id}
+* **GET qfoodtrackings.id** - https://localhost/v1/qfoodtrackings/{id}
+* **DELETE qfoodtrackings.id** - https://localhost/v1/qfoodtrackings/{id}
 * **POST qfoodtrackings** - https://localhost/v1/qfoodtrackings
 * **PATCH qfoodtrackings** - https://localhost/v1/qfoodtrackings
 * **GET qfoodtrackings** - https://localhost/v1/qfoodtrackings
+
+## Gamification
+
+### AgentReport
+
+* **GET agentreports.count** - https://localhost/v1/agentreports/count
+* **PUT agentreports.id** - https://localhost/v1/agentreports/{id}
+* **PATCH agentreports.id** - https://localhost/v1/agentreports/{id}
+* **GET agentreports.id** - https://localhost/v1/agentreports/{id}
+* **DELETE agentreports.id** - https://localhost/v1/agentreports/{id}
+* **POST agentreports** - https://localhost/v1/agentreports
+* **PATCH agentreports** - https://localhost/v1/agentreports
+* **GET agentreports** - https://localhost/v1/agentreports
+
+### Badge
+
+* **GET badges.count** - https://localhost/v1/badges/count
+* **PUT badges.id** - https://localhost/v1/badges/{id}
+* **PATCH badges.id** - https://localhost/v1/badges/{id}
+* **GET badges.id** - https://localhost/v1/badges/{id}
+* **DELETE badges.id** - https://localhost/v1/badges/{id}
+* **POST badges** - https://localhost/v1/badges
+* **PATCH badges** - https://localhost/v1/badges
+* **GET badges** - https://localhost/v1/badges
+
+### CustomizationItem
+
+* **GET customizationitems.count** - https://localhost/v1/customizationitems/count
+* **PUT customizationitems.id** - https://localhost/v1/customizationitems/{id}
+* **PATCH customizationitems.id** - https://localhost/v1/customizationitems/{id}
+* **GET customizationitems.id** - https://localhost/v1/customizationitems/{id}
+* **DELETE customizationitems.id** - https://localhost/v1/customizationitems/{id}
+* **POST customizationitems** - https://localhost/v1/customizationitems
+* **PATCH customizationitems** - https://localhost/v1/customizationitems
+* **GET customizationitems** - https://localhost/v1/customizationitems
+
+### GamificationProfile
+
+* **GET gamificationprofiles.count** - https://localhost/v1/gamificationprofiles/count
+* **PUT gamificationprofiles.id** - https://localhost/v1/gamificationprofiles/{id}
+* **PATCH gamificationprofiles.id** - https://localhost/v1/gamificationprofiles/{id}
+* **GET gamificationprofiles.id** - https://localhost/v1/gamificationprofiles/{id}
+* **DELETE gamificationprofiles.id** - https://localhost/v1/gamificationprofiles/{id}
+* **POST gamificationprofiles** - https://localhost/v1/gamificationprofiles
+* **PATCH gamificationprofiles** - https://localhost/v1/gamificationprofiles
+* **GET gamificationprofiles** - https://localhost/v1/gamificationprofiles
+
+### Mission
+
+* **GET missions.count** - https://localhost/v1/missions/count
+* **PUT missions.id** - https://localhost/v1/missions/{id}
+* **PATCH missions.id** - https://localhost/v1/missions/{id}
+* **GET missions.id** - https://localhost/v1/missions/{id}
+* **DELETE missions.id** - https://localhost/v1/missions/{id}
+* **POST missions** - https://localhost/v1/missions
+* **PATCH missions** - https://localhost/v1/missions
+* **GET missions** - https://localhost/v1/missions
+
+### Question
+
+* **GET questions.count** - https://localhost/v1/questions/count
+* **PUT questions.id** - https://localhost/v1/questions/{id}
+* **PATCH questions.id** - https://localhost/v1/questions/{id}
+* **GET questions.id** - https://localhost/v1/questions/{id}
+* **DELETE questions.id** - https://localhost/v1/questions/{id}
+* **POST questions** - https://localhost/v1/questions
+* **PATCH questions** - https://localhost/v1/questions
+* **GET questions** - https://localhost/v1/questions
+
+## Food
+
+### FoodHabits
+
+* **GET foodqs.count** - https://localhost/v1/foodqs/count
+* **PUT foodqs.id** - https://localhost/v1/foodqs/{id}
+* **PATCH foodqs.id** - https://localhost/v1/foodqs/{id}
+* **GET foodqs.id** - https://localhost/v1/foodqs/{id}
+* **DELETE foodqs.id** - https://localhost/v1/foodqs/{id}
+* **POST foodqs** - https://localhost/v1/foodqs
+* **PATCH foodqs** - https://localhost/v1/foodqs
+* **GET foodqs** - https://localhost/v1/foodqs
