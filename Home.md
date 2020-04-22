@@ -389,3 +389,58 @@ For more details go to the [Query Strings](https://github.com/ocariot/api-gatewa
 * **POST foodqs** - https://localhost/v1/foodqs
 * **PATCH foodqs** - https://localhost/v1/foodqs
 * **GET foodqs** - https://localhost/v1/foodqs
+
+## Missions
+
+### Mission selection
+
+* **GET observations.observations-severities.childId** - https://localhost/v1/observations/observations-severities/{childId}
+* **GET observations.analyze-results.childId** - https://localhost/v1/observations/analyze-results/{childId}
+* **POST observations.update-progress.missionId** - https://localhost/v1/observations/update-progress/{missionId}
+* **POST observations.activate-mission.missionId** - https://localhost/v1/observations/activate-mission/{missionId}
+* **POST observations.complete-mission.missionId** - https://localhost/v1/observations/complete-mission/{missionId}
+* **GET observations.get-active-missions.childId** - https://localhost/v1/observations/get-active-missions/{childId}
+* **GET observations.get-completed-missions.childId** - https://localhost/v1/observations/get-completed-missions/{childId}
+* **GET observations.get-all-missions.childId** - https://localhost/v1/observations/get-all-missions/{childId}
+* **GET observations.get-stratification.childId** - https://localhost/v1/observations/get-stratification/{childId}
+* **POST observations.answer-question.childId** - https://localhost/v1/observations/answer-question/{childId}
+
+### DSS
+
+* **GET observations.get-questionnaires** - https://localhost/v1/observations/get-questionnaires
+* **GET observations.get-week-questionnaires.childId** - https://localhost/v1/observations/get-week-questionnaires/{childId}
+
+### Robot
+
+* **GET robot-result.food-recognition.childId** - https://localhost/v1/robot-result/food-recognition/{childId}
+* **POST robot-result.food-recognition** - https://localhost/v1/robot-result/food-recognition
+* **POST robot-result** - https://localhost/v1/robot-result
+* **GET robot-result.mission.childId** - https://localhost/v1/robot-result/mission/{childId}
+
+### Educator Missions
+
+* **POST educator-missions** - https://localhost/v1/educator-missions
+* **GET educator-missions** - https://localhost/v1/educator-missions
+* **GET educator-missions.missionId** - https://localhost/v1/educator-missions/{missionId}
+* **PUT educator-missions.missionId** - https://localhost/v1/educator-missions/{missionId}
+* **DELETE educator-missions.missionId** - https://localhost/v1/educator-missions/{missionId}
+* **POST educator-missions.activate** - https://localhost/v1/educator-missions/activate
+* **POST educator-missions.validate** - https://localhost/v1/educator-missions/validate
+* **GET educator-missions.active.childId** - https://localhost/v1/educator-missions/active/{childId}
+* **GET educator-missions.completed.childId** - https://localhost/v1/educator-missions/completed/{childId}
+* **POST educator-missions.assign** - https://localhost/v1/educator-missions/assign
+* **GET educator-missions.assign.childId** - https://localhost/v1/educator-missions/assign/{childId}
+
+## Notification
+
+### notifications.user
+
+* **POST notifications.user.userId** - https://localhost/v1/notifications/user/{userId}
+
+### notifications.pendingnotification
+
+* **GET notifications.pendingnotification.userId** - https://localhost/v1/notifications/pendingnotification/{userId}
+
+### notifications.deletetoken
+
+* **DELETE notifications.deletetoken.userId** - https://localhost/v1/notifications/deletetoken/{userId}
