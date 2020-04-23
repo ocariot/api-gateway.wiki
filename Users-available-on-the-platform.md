@@ -13,28 +13,41 @@ There are six user types defined in the context of OCARIoT, they are: Admin, App
 | healthprofessionals | healthprofessionals:create, healthprofessionals:read, healthprofessionals:readAll, healthprofessionals:update, healthprofessionals:delete |
 | applications        | applications:create, applications:read, applications:readAll, applications:update, applications:delete |
 | institutions        | institutions:create, institutions:read, institutions:readAll, institutions:update, institutions:delete |
-| questionnaires      | questionnaires:read |
-| foodrecord          | foodrecord:read |
+| socioquest          | socioquest:read |
+| healthquest         | healthquest:read |
+| parentphyquest      | parentphyquest:read |
+| childrenphyquest    | childrenphyquest:read |
+| habitsquest         | habitsquest:read |
+| foodhabitsquest     | foodhabitsquest:read |
+| perceptionquest     | perceptionquest:read |
+| foodtracking        | foodtracking:create, foodtracking:read, foodtracking:update, foodtracking:delete |
 | physicalactivities  | physicalactivities:read |
 | sleep               | sleep:read |
 | measurements        | measurements:read |
 | environment         | environment:read |
 | missions            | missions:read |
 | gamificationprofile | gamificationprofile:read |
-| notifications       | notifications:create |
+| notifications       | notifications:create, notifications:read, notifications:delete |
 
 ## Application
 
 | Resource            | Scope |
 | ------------------- | ------ |
 | applications        | applications:read |
+| children            | children:readAll |
 | institutions        | institutions:read, institutions:readAll |
-| questionnaires      | questionnaires:create, questionnaires:read |
-| foodrecord          | foodrecord:create, foodrecord:read |
 | physicalactivities  | physicalactivities:create, physicalactivities:read, physicalactivities:update, physicalactivities:delete |
 | sleep               | sleep:create, sleep:read, sleep:update, sleep:delete |
 | measurements        | measurements:create, measurements:read, measurements:delete |
 | environment         | environment:create, environment:read, environment:update, environment:delete |
+| socioquest          | socioquest:read |
+| healthquest         | healthquest:read |
+| parentphyquest      | parentphyquest:read |
+| childrenphyquest    | childrenphyquest:read |
+| habitsquest         | habitsquest:read |
+| foodhabitsquest     | foodhabitsquest:create, foodhabitsquest:read |
+| perceptionquest     | perceptionquest:read |
+| foodtracking        | foodtracking:create, foodtracking:read, foodtracking:update, foodtracking:delete |
 | missions            | missions:create, missions:read, missions:update, missions:delete |
 | gamificationprofile | gamificationprofile:create, gamificationprofile:read, gamificationprofile:update, gamificationprofile:delete |
 | external            | external:sync |
@@ -45,16 +58,15 @@ There are six user types defined in the context of OCARIoT, they are: Admin, App
 | ------------------- | ------ |
 | children            | children:read |
 | institutions        | institutions:read |
-| questionnaires      | questionnaires:create, questionnaires:read |
-| foodrecord          | foodrecord:create, foodrecord:read |
 | physicalactivities  | physicalactivities:create, physicalactivities:read |
 | sleep               | sleep:create, sleep:read |
 | measurements        | measurements:create, measurements:read |
 | environment         | environment:read |
+| foodtracking        | foodtracking:create, foodtracking:read, foodtracking:update, foodtracking:delete |
 | missions            | missions:read |
 | gamificationprofile | gamificationprofile:read, gamificationprofile:update |
 | external            | external:sync |
-| notifications       | notifications:create |
+| notifications       | notifications:create, notifications:read, notifications:delete |
 
 ## Educator
 
@@ -64,16 +76,19 @@ There are six user types defined in the context of OCARIoT, they are: Admin, App
 | educators           | educators:read, educators:update |
 | childrengroups      | childrengroups:create, childrengroups:read, childrengroups:update, childrengroups:delete |
 | institutions        | institutions:read, institutions:readAll, institutions:update |
-| questionnaires      | questionnaires:create, questionnaires:read, questionnaires:update, questionnaires:delete |
-| foodrecord          | foodrecord:create, foodrecord:read, foodrecord:update, foodrecord:delete |
 | physicalactivities  | physicalactivities:create, physicalactivities:read, physicalactivities:update, physicalactivities:delete |
 | sleep               | sleep:create, sleep:read, sleep:update, sleep:delete |
 | measurements        | measurements:create, measurements:read, measurements:delete |
 | environment         | environment:read |
-| missions            | missions:read |
-| gamificationprofile | gamificationprofile:read |
+| childrenphyquest    | childrenphyquest:read |
+| habitsquest         | habitsquest:create, habitsquest:read, habitsquest:update |
+| foodhabitsquest     | foodhabitsquest:create, foodhabitsquest:read, foodhabitsquest:update |
+| perceptionquest     | perceptionquest:create, perceptionquest:read, perceptionquest:update |
+| foodtracking        | foodtracking:create, foodtracking:read, foodtracking:update, foodtracking:delete |
+| missions            | missions:create, missions:read, missions:update, missions:delete |
+| gamificationprofile | gamificationprofile:create gamificationprofile:read gamificationprofile:update |
 | external            | external:sync |
-| notifications       | notifications:create |
+| notifications       | notifications:create, notifications:read, notifications:delete |
 
 ## Family
 
@@ -82,16 +97,22 @@ There are six user types defined in the context of OCARIoT, they are: Admin, App
 | children            | children:read |
 | families            | families:read, families:update |
 | institutions        | institutions:read |
-| questionnaires      | questionnaires:create, questionnaires:read, questionnaires:update, questionnaires:delete |
-| foodrecord          | foodrecord:create, foodrecord:read, foodrecord:update, foodrecord:delete |
 | physicalactivities  | physicalactivities:create, physicalactivities:read, physicalactivities:update, physicalactivities:delete |
 | sleep               | sleep:create, sleep:read, sleep:update, sleep:delete |
 | measurements        | measurements:create, measurements:read, measurements:delete |
 | environment         | environment:read |
-| missions            | missions:read |
-| gamificationprofile | gamificationprofile:read |
+| socioquest          | socioquest:create, socioquest:read, socioquest:update |
+| healthquest         | healthquest:create, healthquest:read, healthquest:update |
+| parentphyquest      | parentphyquest:create, parentphyquest:read, parentphyquest:update |
+| childrenphyquest    | childrenphyquest:read |
+| habitsquest         | habitsquest:create, habitsquest:read, habitsquest:update |
+| foodhabitsquest     | foodhabitsquest:create, foodhabitsquest:read, foodhabitsquest:update |
+| perceptionquest     | perceptionquest:create, perceptionquest:read, perceptionquest:update |
+| foodtracking        | foodtracking:create, foodtracking:read, foodtracking:update, foodtracking:delete |
+| missions            | missions:create missions:read missions:update |
+| gamificationprofile | gamificationprofile:create gamificationprofile:read gamificationprofile:update |
 | external            | external:sync |
-| notifications       | notifications:create |
+| notifications       | notifications:create, notifications:read, notifications:delete |
 
 ## Health Professional
 
@@ -101,13 +122,19 @@ There are six user types defined in the context of OCARIoT, they are: Admin, App
 | healthprofessionals | healthprofessionals:read, healthprofessionals:update |
 | childrengroups      | childrengroups:create, childrengroups:read, childrengroups:update, childrengroups:delete |
 | institutions        | institutions:read, institutions:readAll, institutions:update |
-| questionnaires      | questionnaires:read |
-| foodrecord          | foodrecord:read |
 | physicalactivities  | physicalactivities:read |
 | sleep               | sleep:read |
 | measurements        | measurements:read |
 | environment         | environment:read |
+| socioquest          | socioquest:read |
+| healthquest         | healthquest:read |
+| parentphyquest      | parentphyquest:read |
+| childrenphyquest    | childrenphyquest:create, childrenphyquest:read, childrenphyquest:update |
+| habitsquest         | habitsquest:read |
+| foodhabitsquest     | foodhabitsquest:read |
+| perceptionquest     | perceptionquest:read |
+| foodtracking        | foodtracking:create, foodtracking:read, foodtracking:update, foodtracking:delete |
 | missions            | missions:read |
 | gamificationprofile | gamificationprofile:read |
 | external            | external:sync |
-| notifications       | notifications:create |
+| notifications       | notifications:create, notifications:read, notifications:delete |
