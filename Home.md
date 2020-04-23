@@ -31,7 +31,7 @@ For more details go to the [Query Strings](https://github.com/ocariot/api-gatewa
 ### users     
               
 * **DELETE** [/v1/users/{user_id}](https://github.com/ocariot/api-gateway/wiki/DELETE-users) 
-* **PUT** - [/v1/users/{user_id}/password](https://github.com/ocariot/api-gateway/wiki/PUT-users.password) 
+* **PUT** [/v1/users/{user_id}/password](https://github.com/ocariot/api-gateway/wiki/PUT-users.password) 
 * **POST** [/v1/users/{user_id}/reset-password](https://github.com/ocariot/api-gateway/wiki/POST-users.reset_password) 
 * **POST** [/v1/users/types/{user_type}/scopes](https://github.com/ocariot/api-gateway/wiki/POST-users.types.scopes)
 
