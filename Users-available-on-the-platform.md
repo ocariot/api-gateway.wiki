@@ -13,13 +13,13 @@ There are six user types defined in the context of OCARIoT, they are: Admin, App
 | healthprofessionals | healthprofessionals:create, healthprofessionals:read, healthprofessionals:readAll, healthprofessionals:update, healthprofessionals:delete |
 | applications        | applications:create, applications:read, applications:readAll, applications:update, applications:delete |
 | institutions        | institutions:create, institutions:read, institutions:readAll, institutions:update, institutions:delete |
-| socioquest          | socioquest:read |
-| healthquest         | healthquest:read |
-| parentphyquest      | parentphyquest:read |
-| childrenphyquest    | childrenphyquest:read |
-| habitsquest         | habitsquest:read |
-| foodhabitsquest     | foodhabitsquest:read |
-| perceptionquest     | perceptionquest:read |
+| socioquest          | socioquest:read, socioquest:delete |
+| healthquest         | healthquest:read, healthquest:delete |
+| parentphyquest      | parentphyquest:read, parentphyquest:delete |
+| childrenphyquest    | childrenphyquest:read, childrenphyquest:delete |
+| habitsquest         | habitsquest:read, habitsquest:delete |
+| foodhabitsquest     | foodhabitsquest:read, foodhabitsquest:delete |
+| perceptionquest     | perceptionquest:read, perceptionquest:delete |
 | foodtracking        | foodtracking:create, foodtracking:read, foodtracking:update, foodtracking:delete |
 | physicalactivities  | physicalactivities:read |
 | sleep               | sleep:read |
@@ -101,13 +101,13 @@ There are six user types defined in the context of OCARIoT, they are: Admin, App
 | sleep               | sleep:create, sleep:read, sleep:update, sleep:delete |
 | measurements        | measurements:create, measurements:read, measurements:delete |
 | environment         | environment:read |
-| socioquest          | socioquest:create, socioquest:read, socioquest:update |
-| healthquest         | healthquest:create, healthquest:read, healthquest:update |
-| parentphyquest      | parentphyquest:create, parentphyquest:read, parentphyquest:update |
-| childrenphyquest    | childrenphyquest:read |
-| habitsquest         | habitsquest:create, habitsquest:read, habitsquest:update |
-| foodhabitsquest     | foodhabitsquest:create, foodhabitsquest:read, foodhabitsquest:update |
-| perceptionquest     | perceptionquest:create, perceptionquest:read, perceptionquest:update |
+| socioquest          | socioquest:create, socioquest:read, socioquest:update, socioquest:delete |
+| healthquest         | healthquest:create, healthquest:read, healthquest:update, healthquest:delete |
+| parentphyquest      | parentphyquest:create, parentphyquest:read, parentphyquest:update, parentphyquest:delete |
+| childrenphyquest    | childrenphyquest:read, childrenphyquest:delete |
+| habitsquest         | habitsquest:create, habitsquest:read, habitsquest:update, habitsquest:delete |
+| foodhabitsquest     | foodhabitsquest:create, foodhabitsquest:read, foodhabitsquest:update, foodhabitsquest:delete |
+| perceptionquest     | perceptionquest:create, perceptionquest:read, perceptionquest:update, perceptionquest:delete |
 | foodtracking        | foodtracking:create, foodtracking:read, foodtracking:update, foodtracking:delete |
 | missions            | missions:create missions:read missions:update |
 | gamificationprofile | gamificationprofile:create gamificationprofile:read gamificationprofile:update |
